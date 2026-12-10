@@ -1,0 +1,10 @@
+{
+  "name": "nova-fashion-recommendation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static frontend of the Nova fashion recommendation web app (نُوا).",
+  "packageManager": "npm@11.19.1",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
